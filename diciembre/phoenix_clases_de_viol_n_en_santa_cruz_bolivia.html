@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phoenix | Especial Navidad 15% OFF - Clases de Violín en Santa Cruz</title>
+  <meta name="description" content="¡Oferta Navideña del 15% de descuento en clases de violín en Phoenix! Clases personalizadas para niños, jóvenes y adultos en Santa Cruz, Bolivia. Regala o regálate música.">
+  
+  <!-- SEO JSON-LD ESTRUCTURADO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Phoenix - Clases de Violín",
+    "description": "Música que inspira, aprendizaje que transforma. Clases personalizadas de violín para niños, jóvenes y adultos en Santa Cruz, Bolivia.",
+    "telephone": "+59163607250",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santa Cruz de la Sierra",
+      "addressCountry": "BO"
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "Oferta Navideña 15% de Descuento en Clases de Violín",
+      "areaServed": "Santa Cruz, Bolivia"
+    }
+  }
+  </script>
+
+  <style>
+    /* 1. RESET Y TOKENS DE DISEÑO (WCAG AA & FLUID SCALE) */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      /* Paleta madera de violín + acentos navideños elegantes (Contraste >= 4.5:1) */
+      --primary: #7c2d12;          /* Caoba profundo */
+      --primary-hover: #9a3412;    /* Ámbar tostado */
+      --festive: #991b1b;          /* Rojo navideño intenso AA */
+      --festive-hover: #7f1d1d;    /* Rojo carmesí profundo */
+      --festive-light: #fef2f2;    /* Fondo suave festivo */
+      --accent: #b45309;           /* Dorado barniz */
+      --accent-gold: #f59e0b;      /* Dorado brillante */
+      --accent-light: #fef3c7;     /* Crema cálido */
+      --bg: #fafaf9;               /* Marfil suave */
+      --surface: #ffffff;          /* Blanco puro */
+      --text: #1c1917;             /* Carbón cálido */
+      --text-muted: #57534e;       /* Gris piedra */
+      --border: #e7e5e4;
+      --whatsapp: #15803d;         /* Verde accesible AA */
+      --whatsapp-hover: #166534;
+
+      /* Escala tipográfica y espacial fluida (clamp) */
+      --font-h1: clamp(1.95rem, 2.2vw + 1.35rem, 3.35rem);
+      --font-h2: clamp(1.5rem, 1.3vw + 1.15rem, 2.35rem);
+      --font-h3: clamp(1.15rem, 0.5vw + 1rem, 1.38rem);
+      --font-body: clamp(1rem, 0.25vw + 0.95rem, 1.125rem);
+      --space-section: clamp(3.5rem, 6vw + 1.5rem, 6.25rem);
+      --gutter: clamp(1rem, 2.5vw + 0.5rem, 2rem);
+
+      /* Elevaciones y transiciones */
+      --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.08);
+      --shadow-md: 0 4px 12px rgba(28, 25, 23, 0.08);
+      --shadow-lg: 0 12px 28px -4px rgba(153, 27, 27, 0.16);
+      --radius: 0.875rem;
+      --transition: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: var(--font-body);
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 2. TIPOGRAFÍA Y UTILIDADES */
+    h1, h2, h3 {
+      line-height: 1.18;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    h1 { font-size: var(--font-h1); }
+    h2 { font-size: var(--font-h2); }
+    h3 { font-size: var(--font-h3); font-weight: 700; }
+
+    .container {
+      width: min(100% - (var(--gutter) * 2), 1140px);
+      margin-inline: auto;
+    }
+
+    section {
+      padding-block: var(--space-section);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--accent-light);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.875rem;
+      padding-block: 0.4rem;
+      padding-inline: 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(180, 83, 9, 0.25);
+      margin-block-end: 1.25rem;
+    }
+
+    /* 3. BOTONES ACCESIBLES (>= 44x44px) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      min-height: 50px;
+      min-width: 48px;
+      padding-block: 0.85rem;
+      padding-inline: 1.75rem;
+      border-radius: 0.65rem;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition);
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .btn-festive {
+      background: linear-gradient(135deg, var(--festive) 0%, #b91c1c 100%);
+      color: #ffffff;
+      box-shadow: var(--shadow-md);
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+
+    .btn-festive:hover {
+      background: linear-gradient(135deg, var(--festive-hover) 0%, var(--festive) 100%);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background-color: var(--surface);
+    }
+
+    /* 4. BARRA PROMOCIONAL NAVIDEÑA Y HEADER MINIMALISTA */
+    .promo-ribbon {
+      background: linear-gradient(90deg, #7f1d1d 0%, #991b1b 50%, #7f1d1d 100%);
+      color: #ffffff;
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding-block: 0.55rem;
+      padding-inline: 1rem;
+      border-bottom: 1px solid rgba(253, 230, 138, 0.35);
+    }
+
+    .promo-ribbon strong {
+      color: #fde68a;
+      font-weight: 800;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(250, 250, 249, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding-block: 0.85rem;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-slogan {
+      font-size: 0.76rem;
+      color: var(--primary);
+      font-style: italic;
+      font-weight: 600;
+      margin-inline-start: 2.9rem;
+      margin-block-start: -0.2rem;
+    }
+
+    @media (max-width: 480px) {
+      .brand-slogan {
+        display: none;
+      }
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--festive) 100%);
+      color: #ffffff;
+      border-radius: 0.5rem;
+      display: grid;
+      place-items: center;
+    }
+
+    /* 5. HERO SECTION (REGLA DE LOS 3 SEGUNDOS & LCP OPTIMIZADO) */
+    .hero {
+      padding-block-start: clamp(2.25rem, 4.5vw, 4rem);
+      padding-block-end: var(--space-section);
+      background:
+        radial-gradient(circle at top right, #fee2e2 0%, transparent 40%),
+        radial-gradient(circle at bottom left, #fef3c7 0%, transparent 45%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+      align-items: center;
+      gap: clamp(2rem, 4vw, 3.5rem);
+    }
+
+    .badge-festive {
+      background-color: var(--festive-light);
+      color: var(--festive);
+      border-color: rgba(153, 27, 27, 0.28);
+    }
+
+    .hero-copy h1 span.highlight {
+      color: var(--festive);
+    }
+
+    .hero-copy p {
+      color: var(--text-muted);
+      margin-block: 1.15rem 1.35rem;
+      max-width: 55ch;
+    }
+
+    .gift-callout {
+      background: var(--surface);
+      border-inline-start: 4px solid var(--festive);
+      border-block: 1px solid var(--border);
+      border-inline-end: 1px solid var(--border);
+      border-radius: 0.65rem;
+      padding: 0.9rem 1.1rem;
+      margin-block-end: 1.75rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gift-callout-title {
+      font-weight: 800;
+      color: var(--festive);
+      font-size: 0.98rem;
+      display: block;
+    }
+
+    .gift-callout-desc {
+      font-size: 0.93rem;
+      color: var(--text);
+      margin-block-start: 0.2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .trust-micro {
+      margin-block-start: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.925rem;
+      color: var(--text-muted);
+    }
+
+    .stars {
+      color: #d97706;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+    }
+
+    .hero-visual {
+      background: linear-gradient(145deg, #29150e 0%, #451a03 60%, #7f1d1d 100%);
+      border: 2px solid rgba(245, 158, 11, 0.45);
+      border-radius: 1.25rem;
+      padding: 1.25rem;
+      box-shadow: var(--shadow-lg);
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Sello 15% Descuento inspirado en el flyer promocional */
+    .discount-seal {
+      position: absolute;
+      bottom: 1rem;
+      right: 1rem;
+      width: clamp(128px, 28%, 156px);
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #dc2626, #7f1d1d);
+      border: 3px solid #fde68a;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0.5rem;
+      color: #ffffff;
+      transform: rotate(-4deg);
+    }
+
+    .discount-seal .pct {
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      font-weight: 900;
+      line-height: 0.95;
+      color: #fde68a;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+    }
+
+    .discount-seal .off-label {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-block-start: 0.15rem;
+    }
+
+    .discount-seal .off-sub {
+      background: #f59e0b;
+      color: #1c1917;
+      font-size: 0.62rem;
+      font-weight: 800;
+      padding: 0.15rem 0.45rem;
+      border-radius: 999px;
+      margin-block-start: 0.25rem;
+      line-height: 1.1;
+    }
+
+    /* 6. BARRA DE VALIDACIÓN / PROPUESTA LOCAL */
+    .trust-bar {
+      background-color: var(--surface);
+      border-block: 1px solid var(--border);
+      padding-block: 1.75rem;
+    }
+
+    .trust-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .trust-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* 6.5 SECCIÓN DE VIDEO DE PRESENTACIÓN */
+    .video-section {
+      background: radial-gradient(circle at center, #fef3c7 0%, transparent 65%);
+    }
+
+    .video-frame-wrapper {
+      max-width: 880px;
+      margin-inline: auto;
+      background: var(--surface);
+      padding: clamp(0.65rem, 1.5vw, 1rem);
+      border-radius: 1.25rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .video-responsive {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 0.85rem;
+      overflow: hidden;
+      background-color: #1c1917;
+    }
+
+    .video-responsive iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-cta-bar {
+      margin-block-start: 1.75rem;
+      text-align: center;
+    }
+
+    /* 7. MATRIZ DE BENEFICIOS CON CONTAINER QUERIES */
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin-inline: auto;
+      margin-block-end: clamp(2.5rem, 4vw, 3.5rem);
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      margin-block-start: 0.85rem;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: var(--gutter);
+    }
+
+    .card-container {
+      container-type: inline-size;
+      container-name: benefit-card;
+    }
+
+    .benefit-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      height: 100%;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    @container benefit-card (min-width: 420px) {
+      .benefit-card {
+        flex-direction: row;
+        align-items: flex-start;
+      }
+    }
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 0.75rem;
+      background-color: var(--accent-light);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .benefit-card p {
+      color: var(--text-muted);
+      font-size: 0.975rem;
+    }
+
+    /* 8. MODALIDADES DE APRENDIZAJE */
+    .modes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: var(--gutter);
+    }
+
+    .mode-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mode-card.featured {
+      border: 2px solid var(--festive);
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+
+    .mode-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--festive);
+    }
+
+    .mode-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-block-start: 1rem;
+    }
+
+    .mode-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .mode-list svg {
+      color: var(--whatsapp);
+      flex-shrink: 0;
+      margin-block-start: 0.2rem;
+    }
+
+    /* 9. ACORDEÓN FAQ ACCESIBLE */
+    .faq-wrapper {
+      max-width: 760px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      min-height: 56px;
+      padding-block: 1rem;
+      padding-inline: 1.5rem;
+      background: transparent;
+      border: none;
+      text-align: start;
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .faq-trigger:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: -3px;
+    }
+
+    .faq-chevron {
+      transition: transform var(--transition);
+      flex-shrink: 0;
+      color: var(--primary);
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      padding-inline: 1.5rem;
+      padding-block-end: 1.25rem;
+      color: var(--text-muted);
+      font-size: 0.975rem;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* 10. CAJA DE CONVERSIÓN FINAL (WHATSAPP BUILDER) */
+    .cta-box {
+      background: linear-gradient(135deg, #451a03 0%, var(--primary) 52%, var(--festive) 100%);
+      color: #ffffff;
+      border: 2px solid rgba(253, 230, 138, 0.35);
+      border-radius: 1.5rem;
+      padding: clamp(2rem, 5vw, 3.5rem);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 2.5rem;
+      align-items: center;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .cta-box h2 {
+      color: #ffffff;
+    }
+
+    .cta-box p {
+      color: #fde68a;
+      margin-block-start: 0.85rem;
+    }
+
+    .cta-urgency-pill {
+      display: inline-block;
+      margin-block-start: 1.25rem;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(253, 230, 138, 0.45);
+      color: #ffffff;
+      padding: 0.65rem 1rem;
+      border-radius: 0.65rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .lead-form {
+      background: var(--surface);
+      color: var(--text);
+      padding: 1.75rem;
+      border-radius: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .form-group label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .form-control {
+      min-height: 46px;
+      padding-inline: 0.9rem;
+      border: 1.5px solid var(--border);
+      border-radius: 0.5rem;
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .form-control:focus {
+      outline: 3px solid var(--accent);
+      border-color: var(--primary);
+    }
+
+    /* 11. FOOTER MINIMALISTA */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding-block: 2.25rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CINTA PROMOCIONAL NAVIDEÑA -->
+  <div class="promo-ribbon">
+    🎄 ¡Oferta Navideña Phoenix! Aprovecha <strong>15% DE DESCUENTO</strong> en nuestras clases de violín en Santa Cruz &bull; Cupos limitados
+  </div>
+
+  <!-- ENCABEZADO STICKY -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#" class="brand" aria-label="Phoenix - Inicio">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18V5l12-2v13"></path>
+              <circle cx="6" cy="18" r="3"></circle>
+              <circle cx="18" cy="16" r="3"></circle>
+            </svg>
+          </span>
+          <span>Phoenix</span>
+        </a>
+        <span class="brand-slogan">Música que inspira, aprendizaje que transforma.</span>
+      </div>
+
+      <a href="https://wa.me/59163607250?text=%C2%A1Hola%20Phoenix!%20Quiero%20aprovechar%20la%20OFERTA%20NAVIDE%C3%91A%20del%2015%25%20de%20descuento%20en%20las%20clases%20de%20viol%C3%ADn%20en%20Santa%20Cruz." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span>Pedir 15% OFF</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECCIÓN HERO (PRIMER PLIEGUE DE CONVERSIÓN NAVIDEÑA) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge badge-festive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+            Especial Navidad en Santa Cruz, Bolivia
+          </span>
+          <h1>¿Cuántas <span class="highlight">Navidades más</span> dejarás pasar sin cumplir el sueño de aprender a tocar el violín?</h1>
+          <p>Muchos niños tienen un talento musical esperando ser descubierto, y muchos adultos guardan el sueño de tocar un instrumento pero lo dejan para después. <strong>¡Esta Navidad puede ser diferente!</strong></p>
+
+          <div class="gift-callout">
+            <span class="gift-callout-title">🎁 ¡En Phoenix tenemos un regalo especial para ti!</span>
+            <p class="gift-callout-desc">Aprovecha nuestro <strong>15% de descuento navideño</strong> en clases personalizadas. Regálate o regala a alguien especial la oportunidad de descubrir la música.</p>
+          </div>
+          
+          <div class="hero-actions">
+            <a href="#agendar" class="btn btn-festive">
+              Reclamar mi 15% de Descuento
+            </a>
+            <a href="#video-presentacion" class="btn btn-outline">
+              Ver Video de Clases
+            </a>
+          </div>
+
+          <div class="trust-micro">
+            <span class="stars" aria-label="Calificación excelente">★★★★★</span>
+            <span>Para niños, jóvenes y adultos &bull; Enseñanza desde cero</span>
+          </div>
+        </div>
+
+        <!-- ILUSTRACIÓN VECTORIAL OPTIMIZADA PARA LCP + SELLO 15% OFF -->
+        <div class="hero-visual" role="img" aria-label="Violín clásico navideño con destellos dorados y sello de 15 por ciento de descuento en Phoenix">
+          <svg width="440" height="330" viewBox="0 0 440 330" fill="none" xmlns="http://www.w3.org/2000/svg" fetchpriority="high">
+            <!-- Destellos navideños cálidos -->
+            <circle cx="80" cy="65" r="3" fill="#FDE68A" fill-opacity="0.7"/>
+            <circle cx="365" cy="55" r="4" fill="#F59E0B" fill-opacity="0.75"/>
+            <circle cx="65" cy="260" r="3.5" fill="#FDE68A" fill-opacity="0.6"/>
+            <circle cx="145" cy="45" r="2.5" fill="#FBBF24" fill-opacity="0.8"/>
+            <circle cx="315" cy="95" r="2.5" fill="#FDE68A" fill-opacity="0.65"/>
+
+            <!-- Pentagrama dorado festivo -->
+            <path d="M25 110 Q 150 72, 275 110 T 415 102" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.35"/>
+            <path d="M25 125 Q 150 87, 275 125 T 415 117" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.35"/>
+            <path d="M25 140 Q 150 102, 275 140 T 415 132" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.35"/>
+            <path d="M25 155 Q 150 117, 275 155 T 415 147" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.35"/>
+            
+            <!-- Cuerpo del Violín Estilizado -->
+            <g transform="translate(195, 165) rotate(-32)">
+              <!-- Caja de resonancia -->
+              <path d="M-38 -55 C-62 -55, -68 -18, -42 -5 C-28 2, -28 18, -48 28 C-75 42, -68 95, 0 95 C68 95, 75 42, 48 28 C28 18, 28 2, 42 -5 C68 -18, 62 -55, 38 -55 C18 -55, 12 -45, 0 -45 C-12 -45, -18 -55, -38 -55 Z" fill="#B45309" stroke="#FDE68A" stroke-width="3"/>
+              <!-- Brillo barniz -->
+              <path d="M-28 -42 C-42 -42, -45 -22, -28 -14" stroke="#FEF3C7" stroke-width="3" stroke-linecap="round" stroke-opacity="0.75"/>
+              <!-- Efes acústicas -->
+              <path d="M-22 18 C-28 28, -16 42, -22 52" stroke="#29150E" stroke-width="3" stroke-linecap="round"/>
+              <path d="M22 18 C28 28, 16 42, 22 52" stroke="#29150E" stroke-width="3" stroke-linecap="round"/>
+              <!-- Puente -->
+              <rect x="-14" y="32" width="28" height="4" rx="1" fill="#FDE68A"/>
+              <!-- Cordal y mentonera -->
+              <path d="M-8 62 L8 62 L4 88 L-4 88 Z" fill="#1C1917"/>
+              <ellipse cx="-24" cy="74" rx="16" ry="11" fill="#292524"/>
+              <!-- Diapasón y mástil -->
+              <rect x="-6" y="-128" width="12" height="150" rx="2" fill="#1C1917"/>
+              <!-- Voluta -->
+              <circle cx="0" cy="-136" r="8" fill="#B45309" stroke="#FDE68A" stroke-width="1.5"/>
+              <circle cx="-10" cy="-126" r="3" fill="#1C1917"/>
+              <circle cx="10" cy="-120" r="3" fill="#1C1917"/>
+              <!-- Cuerdas -->
+              <line x1="-3" y1="-128" x2="-3" y2="62" stroke="#FEF3C7" stroke-width="0.9"/>
+              <line x1="-1" y1="-128" x2="-1" y2="62" stroke="#FEF3C7" stroke-width="0.9"/>
+              <line x1="1" y1="-128" x2="1" y2="62" stroke="#FEF3C7" stroke-width="0.9"/>
+              <line x1="3" y1="-128" x2="3" y2="62" stroke="#FEF3C7" stroke-width="0.9"/>
+            </g>
+
+            <!-- Arco cruzado -->
+            <line x1="65" y1="245" x2="335" y2="115" stroke="#FDE68A" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="70" y1="250" x2="332" y2="121" stroke="#F59E0B" stroke-width="1.2"/>
+          </svg>
+
+          <div class="discount-seal" aria-label="15 por ciento de descuento en nuestras clases de violín">
+            <span class="pct">15%</span>
+            <span class="off-label">DE DESCUENTO</span>
+            <span class="off-sub">En clases de violín</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BARRA DE CONFIANZA -->
+    <div class="trust-bar">
+      <div class="container trust-items">
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          <span>Enseñanza desde cero, sin experiencia previa</span>
+        </div>
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          <span>Horarios flexibles en Santa Cruz</span>
+        </div>
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <span>15% OFF por campaña navideña</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECCIÓN DE VIDEO DE PRESENTACIÓN -->
+    <section id="video-presentacion" class="video-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge">Conoce nuestra metodología</span>
+          <h2>Descubre cómo son nuestras clases de violín en Phoenix</h2>
+          <p>Mira este breve video y comprueba nuestro aprendizaje práctico y dinámico con el que ayudamos a niños, jóvenes y adultos a cumplir su sueño musical.</p>
+        </div>
+
+        <div class="video-frame-wrapper">
+          <div class="video-responsive">
+            <iframe
+              src="https://player.vimeo.com/video/1254697307?h=5d549a4d9a&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+              title="Presentación de Clases de Violín - Phoenix Santa Cruz"
+              allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="video-cta-bar">
+          <a href="#agendar" class="btn btn-festive">
+            Aprovechar 15% de Descuento Navideño
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATRIZ DE BENEFICIOS (5 PILARES DEL ANUNCIO) -->
+    <section id="beneficios">
+      <div class="container">
+        <div class="section-header">
+          <h2>¿Qué encontrarás en Phoenix?</h2>
+          <p>Un sistema pensado para que disfrutes el proceso musical sin frustraciones y veas avances reales desde tus primeras lecciones.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="card-container">
+            <article class="benefit-card">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <div>
+                <h3>Clases Personalizadas para Todas las Edades</h3>
+                <p>Programas adaptados especialmente para <strong>niños, jóvenes y adultos</strong>, respetando el ritmo y objetivos musicales de cada alumno.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-container">
+            <article class="benefit-card">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+              <div>
+                <h3>Enseñanza desde Cero</h3>
+                <p>No necesitas experiencia previa ni saber leer partituras. Te guiamos paso a paso en postura, afinación y lectura musical aplicada.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-container">
+            <article class="benefit-card">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+              </div>
+              <div>
+                <h3>Aprendizaje Práctico y Dinámico</h3>
+                <p>Combinamos técnica saludable con melodías motivadoras para que disfrutes tocar el violín desde el primer día sin aburrirte.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-container">
+            <article class="benefit-card">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+              </div>
+              <div>
+                <h3>Seguimiento Personalizado de tu Progreso</h3>
+                <p>Evaluamos cada avance en tu postura, sonido y afinación para corregir vicios a tiempo y asegurar una evolución constante.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-container">
+            <article class="benefit-card">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </div>
+              <div>
+                <h3>Horarios Flexibles</h3>
+                <p>Coordinamos tus sesiones según tu disponibilidad escolar, universitaria o laboral en Santa Cruz para que nada detenga tu sueño.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODALIDADES / PROGRAMAS -->
+    <section id="modalidades" style="background-color: var(--surface); border-block: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Programas con 15% de Descuento Navideño</h2>
+          <p>Elige la opción ideal para ti o para sorprender a alguien especial esta Navidad.</p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card featured">
+            <div>
+              <span class="mode-tag">15% OFF Navidad &bull; Más solicitado</span>
+              <h3>Iniciación desde Cero</h3>
+              <ul class="mode-list">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Conocimiento del instrumento, cuidado y afinación básica.</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Control de arco y primeras melodías afinadas.</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Lectura musical paso a paso sin complicaciones.</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59163607250?text=%C2%A1Hola%20Phoenix!%20Quisiera%20informaci%C3%B3n%20sobre%20Iniciaci%C3%B3n%20desde%20Cero%20con%20el%2015%25%20de%20descuento%20navide%C3%B1o." class="btn btn-festive" target="_blank" rel="noopener noreferrer">
+              Consultar con 15% OFF
+            </a>
+          </article>
+
+          <article class="mode-card">
+            <div>
+              <span class="mode-tag">Regalo Especial de Navidad</span>
+              <h3>Bono Regalo para Niños y Adultos</h3>
+              <ul class="mode-list">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Regala una experiencia artística inolvidable esta Navidad.</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Pedagogía lúdica para niños y método práctico para adultos.</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Asesoría gratuita para elegir el tamaño de violín (1/4 a 4/4).</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59163607250?text=%C2%A1Hola%20Phoenix!%20Me%20interesa%20regalar%20clases%20de%20viol%C3%ADn%20esta%20Navidad%20con%20el%2015%25%20de%20descuento." class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+              Regalar Clases (15% OFF)
+            </a>
+          </article>
+
+          <article class="mode-card">
+            <div>
+              <span class="mode-tag">Desarrollo técnico</span>
+              <h3>Nivel Intermedio y Perfeccionamiento</h3>
+              <ul class="mode-list">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Cambios de posición, vibrato y expresividad musical.</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Corrección de hábitos posturales y limpieza de sonido.</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Preparación de repertorio solista o ensamble.</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59163607250?text=%C2%A1Hola%20Phoenix!%20Quisiera%20informaci%C3%B3n%20sobre%20Nivel%20Intermedio%20con%20el%2015%25%20de%20descuento%20navide%C3%B1o." class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+              Consultar Intermedio
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (ACORDEÓN ACCESIBLE) -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2>Preguntas Frecuentes</h2>
+          <p>Resolvemos tus dudas antes de comenzar tu camino musical con Phoenix.</p>
+        </div>
+
+        <div class="faq-wrapper" id="faq-accordion">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+              <span>¿Necesito saber leer partituras para empezar?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="faq-1" class="faq-panel">
+              <p>No es necesario. En Phoenix te enseñamos lectura musical de forma gradual y aplicada directamente al instrumento, para que entiendas lo que tocas desde la primera lección sin sentirte abrumado por teoría compleja.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>¿Aún no tengo violín propio, me pueden asesorar?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="faq-2" class="faq-panel" hidden>
+              <p>¡Por supuesto! Te orientamos gratuitamente sobre qué medida de violín necesitas según tu estatura o la edad del alumno, y qué características revisar antes de comprarlo en Santa Cruz para que hagas una buena inversión.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>¿Existe una edad límite para aprender a tocar el violín?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="faq-3" class="faq-panel" hidden>
+              <p>En absoluto. Trabajamos tanto con niños desde temprana edad como con jóvenes y adultos que siempre soñaron con tocar el violín. Cada clase se adapta a tus objetivos personales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAJA DE CONVERSIÓN DIRECTA A WHATSAPP -->
+    <section id="agendar">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <span class="badge" style="background: rgba(255,255,255,0.16); color: #ffffff; border-color: rgba(253, 230, 138, 0.45);">
+              🎄 Oferta Navideña &bull; 15% de Descuento
+            </span>
+            <h2>¡No dejes tu sueño para el próximo año!</h2>
+            <p>Esta Navidad, regálate o regala a alguien especial la oportunidad de descubrir el maravilloso mundo de la música. Escríbenos ahora al <strong>63607250</strong> y asegura tu descuento.</p>
+            <div class="cta-urgency-pill">
+              ✨ Cupón automático: <strong>NAVIDAD15</strong> (15% OFF en inscripción)
+            </div>
+          </div>
+
+          <form class="lead-form" id="whatsapp-form">
+            <div class="form-group">
+              <label for="gift-target">¿Para quién son las clases?</label>
+              <select id="gift-target" class="form-control">
+                <option value="Para mí (Regalo personal)">Para mí (Regalo personal)</option>
+                <option value="Para regalar a un niño/a">Para regalar a un niño/a</option>
+                <option value="Para regalar a un joven o adulto">Para regalar a un joven o adulto</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="student-name">Tu Nombre (o del alumno)</label>
+              <input type="text" id="student-name" class="form-control" placeholder="Ej. Camila Mendoza" required maxlength="60">
+            </div>
+
+            <div class="form-group">
+              <label for="student-level">Nivel de experiencia</label>
+              <select id="student-level" class="form-control">
+                <option value="Principiante (Desde cero)">Principiante (Desde cero)</option>
+                <option value="Con conocimientos básicos">Con conocimientos básicos</option>
+                <option value="Intermedio / Perfeccionamiento">Intermedio / Perfeccionamiento</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="has-violin">¿Cuentas con violín propio?</label>
+              <select id="has-violin" class="form-control">
+                <option value="Sí, ya tengo violín">Sí, ya tengo violín</option>
+                <option value="No, necesito asesoría para adquirir uno">No, necesito asesoría para adquirir uno</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%; margin-block-start: 0.5rem;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Solicitar 15% OFF por WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Phoenix — Clases de Violín</strong> &bull; <em>Música que inspira, aprendizaje que transforma.</em></p>
+      <p style="margin-block-start: 0.35rem;">Santa Cruz de la Sierra, Bolivia &bull; WhatsApp directo: +591 63607250</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Delegación de eventos para el Acordeón FAQ accesible (INP optimizado)
+      const faqContainer = document.getElementById('faq-accordion');
+      if (faqContainer) {
+        faqContainer.addEventListener('click', (event) => {
+          const trigger = event.target.closest('.faq-trigger');
+          if (!trigger) return;
+
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panelId = trigger.getAttribute('aria-controls');
+          const panel = document.getElementById(panelId);
+
+          if (panel) {
+            trigger.setAttribute('aria-expanded', String(!isExpanded));
+            panel.hidden = isExpanded;
+          }
+        });
+      }
+
+      // 2. Generador seguro de enlace WhatsApp con Oferta Navideña 15% OFF (Prevención XSS OWASP)
+      const waForm = document.getElementById('whatsapp-form');
+      if (waForm) {
+        waForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+
+          const giftTarget = document.getElementById('gift-target').value;
+          const rawName = document.getElementById('student-name').value.trim();
+          const level = document.getElementById('student-level').value;
+          const violinStatus = document.getElementById('has-violin').value;
+
+          const safeName = rawName.replace(/[<>]/g, '') || 'Interesado/a';
+
+          const messageLines = [
+            '¡Hola Phoenix! 🎄🎻 Quisiera solicitar información para inscribirme aprovechando la *OFERTA NAVIDEÑA del 15% DE DESCUENTO*.',
+            '',
+            `*Modalidad:* ${giftTarget}`,
+            `*Nombre:* ${safeName}`,
+            `*Nivel:* ${level}`,
+            `*Instrumento:* ${violinStatus}`
+          ];
+
+          const encodedMessage = encodeURIComponent(messageLines.join('\n'));
+          const phoneBolivia = '59163607250';
+          const whatsappUrl = `https://wa.me/${phoneBolivia}?text=${encodedMessage}`;
+
+          if (whatsappUrl.startsWith('https://wa.me/')) {
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
